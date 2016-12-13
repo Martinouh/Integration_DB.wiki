@@ -19,6 +19,16 @@
 
 > mysql:latest
 
+
+
+# Schéma Entité-Association : 
+
+
 ![Schéma Entité-Association](http://i.imgur.com/RLgnpNk.png)
+
+
+
+# Schéma Relationnel : 
+
 
 ![Schéma Relationnel](http://i.imgur.com/rgfdci4.png)
