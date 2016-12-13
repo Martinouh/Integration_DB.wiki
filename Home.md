@@ -19,6 +19,6 @@
 
 > mysql:latest
 
-![Schéma Entité-Association](http://imgur.com/a/eHqcq)
+![Schéma Entité-Association](http://i.imgur.com/a/eHqcq)
 
-![Schéma Relationnel](http://imgur.com/a/QUlKM)
+![Schéma Relationnel](http://i.imgur.com/a/QUlKM)
